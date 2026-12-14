@@ -1,0 +1,19 @@
+on:
+  push:
+  pull_request:
+
+jobs:
+  lint:
+    name: Syntax Check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Installing shfmt...
+        run: |
+          set -e
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends shellcheck shfmt jq yamllint
+      - name: Checking shell formatting...
+        run: shfmt -d .

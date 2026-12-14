@@ -1,0 +1,20 @@
+##########################
+##### config.ghostty #####
+##########################
+
+# Theme:
+theme = noctalia
+
+# Font:
+font-size = 14
+
+# Opacity:
+background-opacity = 0.80
+
+# Cursor:
+cursor-style = bar
+cursor-style-blink = true 
+
+# Window:
+window-padding-x = 15
+window-padding-y = 5

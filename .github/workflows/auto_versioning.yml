@@ -1,0 +1,64 @@
+name: Automatic Versioning
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-versioning-main
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Tag and publish verified release
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository and tags
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Create version tag and release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          version="$(git tag --points-at "$GITHUB_SHA" --list 'v[0-9]*' | sort -V | tail -n 1)"
+          if [[ -z "$version" ]]; then
+            latest_tag="$(git tag --list 'v[0-9]*' --sort=-v:refname | sed -n '1p')"
+            base_version="${latest_tag:-$(cat .version/latest)}"
+            if [[ "$base_version" =~ ^v([0-9]+)\.([0-9]+)\.([0-9]+)$ ]]; then
+              version="v${BASH_REMATCH[1]}.${BASH_REMATCH[2]}.$((${BASH_REMATCH[3]} + 1))"
+            else
+              echo "Invalid version in .version/latest or latest tag: $base_version" >&2
+              exit 1
+            fi
+            git tag -a "$version" "$GITHUB_SHA" -m "Release $version"
+            git push origin "$version"
+          fi
+
+          : > sha512sum.txt
+          release_assets=()
+          for arch in x86_64 aarch64; do
+            archive_name="NCTRN-${version}-linux-${arch}.zip"
+            git archive --format=zip --output="$archive_name" "$version"
+            sha512sum "$archive_name" >> sha512sum.txt
+            release_assets+=("$archive_name")
+          done
+
+          if gh release view "$version" >/dev/null 2>&1; then
+            gh release upload "$version" "${release_assets[@]}" sha512sum.txt --clobber
+          else
+            gh release create "$version" "${release_assets[@]}" sha512sum.txt \
+              --title "NCTRN $version" \
+              --notes "Automated NCTRN release."
+          fi

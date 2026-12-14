@@ -1,0 +1,21 @@
+schema_version = 1
+
+[browser]
+activation_mode = "single_click"
+always_show_full_path = true
+always_show_status_bar = true
+background_opacity = 0.85
+chooser_show_hidden = true
+corner_radius_scale = 2.0
+expandable_folders = true
+grid_icon_size = 64
+list_icon_size = 32
+miller_column_width = 508
+show_hidden = true
+show_permanent_deletion = true
+show_preview = false
+show_sidebar = true
+sidebar_tree = true
+sidebar_width = 287
+terminal_command = "uwsm app -- ghostty"
+view_mode = "grid"
