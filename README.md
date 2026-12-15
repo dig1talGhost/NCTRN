@@ -29,9 +29,17 @@ curl -fsSL https://raw.githubusercontent.com/dig1talGhost/NCTRN/main/install.sh 
 - File Manager: `luciole`
 - Compositor: `hyprland` (uwsm managed)
 
-<br>
+#### General keybinds
+- `SUPER` + `RETURN` : ghostty
+- `SUPER` + `B` : firefox-nightly
+- `SUPER` + `Q` : kill active window
+- `SUPER` + `SHIFT` + `N` : trigger screenshot utility
+- `SUPER` + `CTRL` + `M` : kill hyprland
 
 **If you run into any issues, please create an issue using the [issue-template](.github/ISSUE_TEMPLATE/BUG_REPORT.md)**.
 
 ### Screenshots
 <img src="assets/screenshots/screenshot.png"/>
+<img src="assets/screenshots/screenshot-02.png"/>
+<img src="assets/screenshots/screenshot-03.png"/>
+<img src="assets/screenshots/screenshot-04.png"/>
