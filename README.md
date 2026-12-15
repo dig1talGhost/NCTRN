@@ -3,7 +3,7 @@ Fully-featured [Noctalia](https://noctalia.dev) + [Hyprland](https://hypr.land) 
 
 > [!WARNING]
 > - This project is very new, which means it's not very stable at the momment
-> - Please consider trying in a VM instead of blindly run the installer on your main machine
+> - Please consider trying in a VM instead of blindly running the installer on your main machine
 
 #### Before you start
 It is recommended to have a minimal, up-to-date arch-base installation. \
