@@ -29,6 +29,8 @@ curl -fsSL https://raw.githubusercontent.com/dig1talGhost/NCTRN/main/install.sh 
 - File Manager: `luciole`
 - Compositor: `hyprland` (uwsm managed)
 
+<br>
+
 **If you run into any issues, please create an issue using the [issue-template](.github/ISSUE_TEMPLATE/BUG_REPORT.md)**.
 
 ### Screenshots
