@@ -14,7 +14,7 @@ sudo pacman -S --needed --noconfirm curl git xdg-utils xdg-user-dirs vim network
 
 Also, make sure you have created all your user directories:
 ```bash
-$ xdg-user-dirs-update && mkdir -p "$HOME/.config"
+xdg-user-dirs-update && mkdir -p "$HOME/.config"
 ```
 
 #### Installation
