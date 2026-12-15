@@ -10,7 +10,7 @@ local defaultTerm    = "ghostty"
 -- Custom:
 hl.bind(mainMod .. " + CTRL + M", hl.dsp.exec_cmd("~/.config/hypr/scripts/hyprland-stop.sh"))
 hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd("uwsm app -- " .. defaultTerm))
-hl.bind(mainMod .. " + E", hl.dsp.exec_cmd("uwsm app -- ~/.config/hypr/scripts/sandboxes/bwrap-nautilus.sh"))
+hl.bind(mainMod .. " + E", hl.dsp.exec_cmd("uwsm app -- ~/.config/hypr/scripts/sandboxes/bwrap-luciole.sh"))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("uwsm app -- " .. defaultBrowser))
 
 -- General:

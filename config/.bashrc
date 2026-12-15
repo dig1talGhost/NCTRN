@@ -21,7 +21,7 @@ alias poweroff="~/.config/hypr/scripts/poweroff.sh"
 alias nctrn-start="~/.config/hypr/scripts/hyprland-start.sh"
 alias nctrn-stop="~/.config/hypr/scripts/hyprland-stop.sh"
 alias lumine="~/.config/hypr/scripts/lumineV3.sh"
-alias r4in="firejail --apparmor unimatrix -a -b -f -s 97"
+alias r4in="unimatrix -a -b -f -s 97"
 
 # ===== General environment ======
 export PATH=$PATH:"$HOME/.local/bin/"
