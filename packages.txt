@@ -65,3 +65,4 @@ xdg-utils
 lsd
 ibus
 greetd
+unimatrix-git

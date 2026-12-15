@@ -9,7 +9,7 @@ theme = noctalia
 font-size = 14
 
 # Opacity:
-background-opacity = 0.80
+# background-opacity = 0.80
 
 # Cursor:
 cursor-style = bar
