@@ -23,6 +23,31 @@ Run this command to initiate the installer:
 curl -fsSL https://raw.githubusercontent.com/dig1talGhost/NCTRN/main/install.sh | bash
 ```
 
+#### Monitor(s) configuration
+To configure your monitor(s), you need to edit [`monitor.lua`](/config/hypr/conf/monitor.lua).
+
+> [!TIP]
+> - Run `hyprctl monitors` to detect and list all available monitors.
+
+Here's an example configuration in [`monitor.lua`](/config/hypr/conf/monitor.lua):
+```lua
+hl.monitor({
+	output    = "eDP-1",
+	mode      = "1920x1080@120.035",
+	position  = "2048x0",
+	scale     = "1",
+})
+```
+
+Optionally, you can set your monitor(s) as env variables for extra compatibility. \
+Edit [`environment.lua`](/config/hypr/conf/environment.lua) and change the values of the following env variables to match your monitor(s):
+```lua
+-- Monitor(s):
+hl.env("PRIMARY_MONITOR", "eDP-1")
+```
+
+Visit [`🖥 Hyprland Wiki`](https://wiki.hypr.land/configuring/core/monitors/) to learn more about configuring your monitor(s)
+
 #### Main Apps
 - Terminal: `ghostty`
 - Browser: `firefox-nightly`
@@ -35,6 +60,10 @@ curl -fsSL https://raw.githubusercontent.com/dig1talGhost/NCTRN/main/install.sh 
 - `SUPER` + `Q` : kill active window
 - `SUPER` + `SHIFT` + `N` : trigger screenshot utility
 - `SUPER` + `CTRL` + `M` : kill hyprland
+
+#### Neovim, firefox and VSCodium
+- Configurations for `firefox` and `VSCodium` will be added soon.
+- My `Neovim` config lives [here](https://github.com/dig1talGhost/nvim) (not included by default in NCTRN).
 
 **If you run into any issues, please create an issue using the [issue-template](.github/ISSUE_TEMPLATE/BUG_REPORT.md)**.
 
