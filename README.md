@@ -61,6 +61,10 @@ Visit [`🖥 Hyprland Wiki`](https://wiki.hypr.land/configuring/core/monitors/) 
 - `SUPER` + `SHIFT` + `N` : trigger screenshot utility
 - `SUPER` + `CTRL` + `M` : kill hyprland
 
+#### Neovim, firefox and VSCodium
+- Configurations for `firefox` and `VSCodium` will be added soon.
+- My `Neovim` config lives [here](https://github.com/dig1talGhost/nvim) (not included by default in NCTRN).
+
 **If you run into any issues, please create an issue using the [issue-template](.github/ISSUE_TEMPLATE/BUG_REPORT.md)**.
 
 ### Screenshots
