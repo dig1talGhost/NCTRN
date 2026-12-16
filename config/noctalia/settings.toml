@@ -543,7 +543,7 @@ umbriel_overview_type_to_launch_enabled = false
     speed = 1.3500000201165676
 
     [shell.greeter_sync]
-    auto_sync = true
+    auto_sync = false
 
     [shell.keyboard_layout]
 
