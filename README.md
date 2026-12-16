@@ -32,10 +32,10 @@ To configure your monitor(s), you need to edit [`monitor.lua`](/config/hypr/conf
 Here's an example configuration in [`monitor.lua`](/config/hypr/conf/monitor.lua):
 ```lua
 hl.monitor({
-       output    = "eDP-1",
-    	mode      = "1920x1080@120.035",
-    	position  = "2048x0",
-    	scale     = "1",
+	output    = "eDP-1",
+	mode      = "1920x1080@120.035",
+	position  = "2048x0",
+	scale     = "1",
 })
 ```
 
