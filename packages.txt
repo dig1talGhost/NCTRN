@@ -2,7 +2,6 @@ curl
 libarchive
 hyprland
 polkit
-hyprpolkitagent
 uwsm
 ghostty
 aquamarine
