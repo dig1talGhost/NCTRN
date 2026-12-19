@@ -494,7 +494,7 @@ enabled = []
 
 [shell]
 app_icon_color = "on_primary"
-avatar_path = "~/.config/NCTRN/assets/logos/pxlghost.png"
+avatar_path = "~/.config/NCTRN/assets/avatars/pxlghost.png"
 button_borders = true
 card_borders = true
 circular_avatar = true
