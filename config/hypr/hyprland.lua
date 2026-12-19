@@ -18,10 +18,10 @@ require("conf.animations-high")
 -- Virtual machine environment:
 -- require("conf.kvm")
 
--- Load noctalia colors
+-- Load noctalia colors:
 require("noctalia").apply_theme()
 
--- Start applications
+-- Start applications:
 hl.on("hyprland.start", function()
     hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
     hl.exec_cmd("gnome-keyring-daemon --start --components=secrets")
