@@ -440,20 +440,20 @@ show_progress_bar = true
 width = 360
 
 [osd]
-background_opacity = 0.9700000286102295
+background_opacity = 0.9599999785423279
 border = true
 border_color = "primary"
 border_width = 1.0
 enabled = true
-follow_focused_output = false
-hide_delay_ms = 1400
+follow_focused_output = true
+hide_delay_ms = 2050
 monitors = []
 offset_x = 30
 offset_y = 5
 orientation = "horizontal"
 position = "top_center"
 position_vertical = "top_center"
-scale = 1.300000011920929
+scale = 1.30000001192092
 
     [osd.kinds]
     bluetooth = true
