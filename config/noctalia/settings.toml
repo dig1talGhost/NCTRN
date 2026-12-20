@@ -226,6 +226,7 @@ show_running = true
 smart_auto_hide = false
 
     [dock.monitor.eDP-1]
+    radius_top_right = 41
 
 [hooks]
 battery_charging = ""
@@ -879,7 +880,7 @@ font_scale = 1.1500000000000001
 font_weight = 400
 icon_color = "primary"
 scale = 1.05
-timezone = "America/Toronto"
+timezone = ""
 
 [widget.control-center]
 anchor = false
@@ -957,10 +958,10 @@ anchor = false
 capsule = false
 color = "secondary"
 font_family = "Fira Code"
-font_scale = 2.5
+font_scale = 1.05
 font_weight = 400
-glyph = "moon-filled"
-scale = 1.0
+glyph = "power"
+scale = 1.1
 
 [widget.spacer]
 interactive = false
