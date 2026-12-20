@@ -65,3 +65,4 @@ lsd
 ibus
 greetd
 unimatrix-git
+bluez

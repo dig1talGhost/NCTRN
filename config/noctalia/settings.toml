@@ -46,6 +46,7 @@ order = [ "default" ]
         "tray",
         "notifications",
         "clipboard",
+        "bluetooth",
         "network",
         "volume",
         "brightness",
