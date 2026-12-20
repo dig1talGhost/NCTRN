@@ -44,14 +44,14 @@ order = [ "default" ]
     enabled = true
     end = [
         "tray",
+        "control-center",
         "notifications",
-        "clipboard",
         "bluetooth",
+        "clipboard",
         "network",
         "volume",
         "brightness",
         "battery",
-        "control-center",
         "session"
     ]
     font_family = "Symbols Nerd Font"
@@ -844,6 +844,9 @@ display_mode = "glyph"
 font_scale = 0.8800000000000001
 scale = 0.95
 
+[widget.bluetooth]
+color = "on_primary_container"
+
 [widget.brightness]
 font_scale = 0.98
 font_weight = 400
@@ -851,7 +854,7 @@ peek_delay_ms = 0
 scale = 0.95
 
 [widget.clipboard]
-color = "tertiary"
+color = "secondary"
 glyph = "clipboard-text-filled"
 
 [widget.clock]
@@ -873,7 +876,7 @@ anchor = false
 color = "on_primary_container"
 font_scale = 0.8400000000000001
 font_weight = 400
-glyph = "brand-github"
+glyph = "ghost-2-filled"
 scale = 1.05
 
 [widget.cpu]
@@ -967,7 +970,7 @@ scale = 0.9000000000000001
 [widget.wallpaper]
 anchor = true
 capsule = false
-color = "tertiary"
+color = "secondary"
 font_scale = 0.35
 font_weight = 400
 glyph = "wallpaper-selector"
