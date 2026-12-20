@@ -65,3 +65,6 @@ lsd
 ibus
 greetd
 unimatrix-git
+bluez
+bluez-utils
+bluez-deprecated-tools

@@ -2,7 +2,7 @@
 Fully-featured [Noctalia](https://noctalia.dev) + [Hyprland](https://hypr.land) desktop installer for [Archlinux](https://archlinux.org).
 
 > [!WARNING]
-> - This project is very new, which means it's not very stable at the momment
+> - This project is very new, which means it's not very stable at the moment
 > - Please consider trying in a VM instead of blindly running the installer on your main machine
 
 #### Before you start
