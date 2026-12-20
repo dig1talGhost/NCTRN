@@ -335,6 +335,7 @@ function main() {
 }
 
 if [[ "${NCTRN_VERIFIED_ARCHIVE:-0}" != "1" ]]; then
+	sudo -v || exit
 	greeter && download_release "$@"
 	exit $?
 fi
