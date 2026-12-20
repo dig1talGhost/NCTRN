@@ -43,6 +43,7 @@ order = [ "default" ]
     contact_shadow = false
     enabled = true
     end = [
+        "audio_visualizer",
         "tray",
         "control-center",
         "notifications",
@@ -69,7 +70,7 @@ order = [ "default" ]
     radius_bottom_left = 0
     radius_bottom_right = 0
     radius_top_left = 3
-    radius_top_right = 3
+    radius_top_right = 2
     reserve_space = true
     scale = 1.6000000163912773
     shadow = true
@@ -78,7 +79,7 @@ order = [ "default" ]
     smart_auto_hide = false
     start = [ "launcher", "wallpaper", "workspaces" ]
     thickness = 38
-    widget_spacing = 14
+    widget_spacing = 13
 
         [bar.default.dead_zone]
         click_through = false
@@ -839,6 +840,15 @@ min_length = 80.0
 title_scroll = "none"
 type = "active_window"
 
+[widget.audio_visualizer]
+bands = 50
+centered = false
+color = "primary"
+font_scale = 1.03
+mirrored = false
+reversed = true
+width = 146
+
 [widget.battery]
 display_mode = "glyph"
 font_scale = 0.8800000000000001
@@ -858,7 +868,7 @@ color = "secondary"
 glyph = "clipboard-text-filled"
 
 [widget.clock]
-anchor = true
+anchor = false
 capsule = false
 capsule_border_width = 0.0
 capsule_opacity = 0.51
