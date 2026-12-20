@@ -26,7 +26,7 @@ order = [ "default" ]
     auto_hide = false
     auto_hide_delay_ms = 0
     auto_hide_reserve_space = false
-    background_opacity = 0.9999999776482582
+    background_opacity = 0.9700000286102295
     border = "on_primary"
     border_width = 0.0
     capsule = false
@@ -90,7 +90,7 @@ warning_threshold = 10
 
 [bluetooth]
 connect_when_enabled = false
-connection_notifications = false
+connection_notifications = true
 
 [brightness]
 enable_ddcutil = false
@@ -116,7 +116,7 @@ refresh_minutes = 15
     use_event_reminders = true
 
 [control_center]
-hidden_tabs = []
+hidden_tabs = [ "media", "bluetooth", "weather", "screen-time" ]
 show_avatar_border = true
 show_session_button = true
 show_shortcut_labels = true
@@ -148,6 +148,9 @@ width = 830
 
     [[control_center.shortcuts]]
     type = "dark_mode"
+
+    [[control_center.shortcuts]]
+    type = "bluetooth"
 
 [desktop_widgets]
 enabled = false
@@ -318,7 +321,7 @@ allow_empty_password = false
 blur_intensity = 0.0
 blurred_desktop = false
 dnd = false
-edge_smoothness = 0.30000001192092896
+edge_smoothness = 0.2899999935179949
 enabled = true
 fingerprint = true
 grace_period_seconds = 0
@@ -453,7 +456,7 @@ offset_y = 5
 orientation = "horizontal"
 position = "top_center"
 position_vertical = "top_center"
-scale = 1.30000001192092
+scale = 1.300000011920929
 
     [osd.kinds]
     bluetooth = true
@@ -523,11 +526,11 @@ polkit_colorize_icons = false
 popup_borders = true
 popup_shadows = true
 readline_shortcuts = false
-screen_time_colorize_icons = false
+screen_time_colorize_icons = true
 screen_time_enabled = false
 settings_expand_all_groups = true
 settings_show_advanced = true
-settings_window_translucent = false
+settings_window_translucent = true
 setup_wizard_enabled = true
 shared_gl_context = true
 show_close_buttons = true
@@ -584,9 +587,9 @@ umbriel_overview_type_to_launch_enabled = false
     border_width = 6.5
     borders = true
     clipboard_placement = "attached"
-    clipboard_position = "top-right"
+    clipboard_position = "top_right"
     control_center_placement = "attached"
-    control_center_position = "top-right"
+    control_center_position = "top_right"
     floating_layer = "top"
     floating_offset = 10
     launcher_placement = "attached"
@@ -600,7 +603,7 @@ umbriel_overview_type_to_launch_enabled = false
     polkit_placement = "attached"
     polkit_position = "auto"
     session_placement = "attached"
-    session_position = "top-right"
+    session_position = "top_right"
     shadow = true
     transparency_mode = "glass"
     wallpaper_placement = "attached"
@@ -760,7 +763,7 @@ swap_pct_critical_threshold = 80.0
 
 [theme]
 builtin = "Tokyo-Night"
-community_palette = ""
+community_palette = "Shien"
 custom_palette = "abstract-swirls-fth"
 mode = "dark"
 pure_black_dark = false
@@ -768,11 +771,24 @@ shell_mode = "dark"
 source = "custom"
 sync_color_scheme = true
 terminal_colors = "palette"
-wallpaper_scheme = "vibrant"
+wallpaper_scheme = "muted"
 
     [theme.templates]
     builtin_ids = [ "btop", "gtk3", "gtk4", "ghostty", "hyprland", "kcolorscheme", "luciole", "qt" ]
-    community_ids = [ "discord", "vscode", "fastfetch", "ibus", "bat", "fzf", "glow", "konsole", "lsd", "starship", "tmux" ]
+    community_ids = [
+        "chromium-based",
+        "discord",
+        "vscode",
+        "fastfetch",
+        "ibus",
+        "bat",
+        "fzf",
+        "glow",
+        "konsole",
+        "lsd",
+        "starship",
+        "tmux"
+    ]
     enable_builtin_templates = true
     enable_community_templates = true
 
@@ -849,7 +865,7 @@ font_scale = 1.1500000000000001
 font_weight = 400
 icon_color = "primary"
 scale = 1.05
-timezone = ""
+timezone = "America/Toronto"
 
 [widget.control-center]
 anchor = false
