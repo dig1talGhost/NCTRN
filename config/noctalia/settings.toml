@@ -26,7 +26,7 @@ order = [ "default" ]
     auto_hide = false
     auto_hide_delay_ms = 0
     auto_hide_reserve_space = false
-    background_opacity = 0.9700000286102295
+    background_opacity = 0.5999999865889549
     border = "on_primary"
     border_width = 0.0
     capsule = false
@@ -40,7 +40,7 @@ order = [ "default" ]
     center = [ "clock" ]
     compositor_blur = true
     concave_edge_corners = true
-    contact_shadow = false
+    contact_shadow = true
     enabled = true
     end = [
         "audio_visualizer",
@@ -61,16 +61,16 @@ order = [ "default" ]
     hover_highlight = false
     layer = "auto"
     margin_edge = 0
-    margin_ends = 10
+    margin_ends = 0
     margin_opposite_edge = 0
     padding = 12
     panel_overlap = 0
     position = "top"
-    radius = 11
+    radius = 10
     radius_bottom_left = 0
     radius_bottom_right = 0
-    radius_top_left = 3
-    radius_top_right = 2
+    radius_top_left = 0
+    radius_top_right = 0
     reserve_space = true
     scale = 1.6000000163912773
     shadow = true
@@ -226,6 +226,7 @@ show_running = true
 smart_auto_hide = false
 
     [dock.monitor.eDP-1]
+    compositor_blur = false
     radius_top_right = 41
 
 [hooks]
@@ -608,7 +609,7 @@ umbriel_overview_type_to_launch_enabled = false
     session_placement = "attached"
     session_position = "top_right"
     shadow = true
-    transparency_mode = "glass"
+    transparency_mode = "soft"
     wallpaper_placement = "attached"
     wallpaper_position = "top_left"
     wallpaper_show_names = true
