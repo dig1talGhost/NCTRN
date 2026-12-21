@@ -28,7 +28,7 @@ order = [ "default" ]
     auto_hide_reserve_space = false
     background_opacity = 0.5999999865889549
     border = "on_primary"
-    border_width = 0.0
+    border_width = 1.0
     capsule = false
     capsule_border_width = 4.0
     capsule_fill = "on_error"
@@ -78,7 +78,7 @@ order = [ "default" ]
     show_tooltip = true
     smart_auto_hide = false
     start = [ "launcher", "wallpaper", "workspaces" ]
-    thickness = 38
+    thickness = 40
     widget_spacing = 13
 
         [bar.default.dead_zone]
