@@ -28,7 +28,7 @@ order = [ "default" ]
     auto_hide_reserve_space = false
     background_opacity = 0.5999999865889549
     border = "on_primary"
-    border_width = 1.0
+    border_width = 0.0
     capsule = false
     capsule_border_width = 4.0
     capsule_fill = "on_error"
@@ -37,7 +37,7 @@ order = [ "default" ]
     capsule_padding = 4.0
     capsule_radius = "auto"
     capsule_thickness = 0.5999999903142452
-    center = [ "clock" ]
+    center = [ "clock", "spacer_3" ]
     compositor_blur = true
     concave_edge_corners = true
     contact_shadow = true
@@ -56,7 +56,7 @@ order = [ "default" ]
         "session"
     ]
     font_family = "Symbols Nerd Font"
-    font_scale = 0.899999987334013
+    font_scale = 0.8899999875575304
     font_weight = 400
     hover_highlight = false
     layer = "auto"
@@ -78,7 +78,7 @@ order = [ "default" ]
     show_tooltip = true
     smart_auto_hide = false
     start = [ "launcher", "wallpaper", "workspaces" ]
-    thickness = 40
+    thickness = 38
     widget_spacing = 13
 
         [bar.default.dead_zone]
@@ -843,13 +843,14 @@ title_scroll = "none"
 type = "active_window"
 
 [widget.audio_visualizer]
-bands = 50
-centered = false
+bands = 34
+centered = true
 color = "primary"
+color_1 = "hover"
 font_scale = 1.03
-mirrored = false
-reversed = true
-width = 146
+mirrored = true
+reversed = false
+width = 166
 
 [widget.battery]
 display_mode = "glyph"
@@ -877,10 +878,10 @@ capsule_opacity = 0.51
 capsule_padding = 9
 capsule_radius = 9
 font_family = "Font Awesome v4 Compatibility"
-font_scale = 1.1500000000000001
+font_scale = 1.7
 font_weight = 400
 icon_color = "primary"
-scale = 1.05
+scale = 0.65
 timezone = ""
 
 [widget.control-center]
@@ -968,6 +969,14 @@ scale = 1.1
 interactive = false
 type = "spacer"
 
+[widget.spacer_2]
+length = 130
+type = "spacer"
+
+[widget.spacer_3]
+length = 0
+type = "spacer"
+
 [widget.temp]
 stat = "cpu_temp"
 type = "sysmon"
@@ -995,5 +1004,6 @@ capsule = false
 colorize_icons = true
 inactive_pill_size = 1.55
 labels_only_when_occupied = true
+max_label_chars = 5
 pill_scale = 0.85
 style = "focus_hint"
