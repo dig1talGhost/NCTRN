@@ -166,7 +166,7 @@ function select_aur_helper() {
 	done
 
 	logger_info "Installing prerequisites for $AUR_HELPER..."
-	sudo pacman -S --needed base-devel git
+	sudo pacman -Syu --needed base-devel git
 
 	mkdir -p "$HOME/.cache"
 	helper_dir="$HOME/.cache/$AUR_HELPER"
