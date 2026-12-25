@@ -333,7 +333,7 @@ function main() {
 	fi
 
 	bash "$PROJECT_ROOT/setup.sh"
-	logger_success "NCTRN installation completed successfully."
+	logger_success "Installation is complete and you may now reboot"
 }
 
 if [[ "${NCTRN_VERIFIED_ARCHIVE:-0}" != "1" ]]; then
