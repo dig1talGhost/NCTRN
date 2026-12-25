@@ -299,7 +299,8 @@ function download_release() {
 		exit 1
 	fi
 
-	logger_info "Release archive integrity verified [ ✓ ]"
+	echo ""
+	logger_success "Release archive integrity verified [ ✓ ]"
 	NCTRN_VERIFIED_ARCHIVE=1 bash "$NCTRN_TEMP_DIR/install.sh" "$@"
 }
 
@@ -320,10 +321,11 @@ function main() {
 	os=$(detect_os)
 	arch=$(detect_arch)
 
-	logger_info "Detected OS             :: ${os}   [ ✓ ]"
-	logger_info "Detected Architecture   :: ${arch}   [ ✓ ]"
+	logger_success "Detected OS             :: ${os}   [ ✓ ]"
+	logger_success "Detected Architecture   :: ${arch}   [ ✓ ]"
 
 	pacman_config
+	echo ""
 
 	select_aur_helper
 	if ! install_packages; then
