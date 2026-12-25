@@ -166,7 +166,7 @@ function select_aur_helper() {
 	done
 
 	logger_info "Installing prerequisites for $AUR_HELPER..."
-	sudo pacman -S --needed base-devel git
+	sudo pacman -Syu --needed base-devel git
 
 	mkdir -p "$HOME/.cache"
 	helper_dir="$HOME/.cache/$AUR_HELPER"
@@ -221,7 +221,7 @@ function install_packages() {
 	logger_info "Installing packages..."
 	echo ""
 
-	if ! "$AUR_HELPER" -S --needed "${missing_packages[@]}" </dev/tty; then
+	if ! "$AUR_HELPER" -Syu --needed "${missing_packages[@]}" </dev/tty; then
 		logger_error "Package installation failed."
 		logger_warn "Review the package-manager output for unresolved conflicts. Configuration was not installed."
 		return 1
@@ -299,7 +299,8 @@ function download_release() {
 		exit 1
 	fi
 
-	logger_info "Release archive integrity verified [ ✓ ]"
+	echo ""
+	logger_success "Release archive integrity verified [ ✓ ]"
 	NCTRN_VERIFIED_ARCHIVE=1 bash "$NCTRN_TEMP_DIR/install.sh" "$@"
 }
 
@@ -320,10 +321,11 @@ function main() {
 	os=$(detect_os)
 	arch=$(detect_arch)
 
-	logger_info "Detected OS             :: ${os}   [ ✓ ]"
-	logger_info "Detected Architecture   :: ${arch}   [ ✓ ]"
+	logger_success "Detected OS             :: ${os}   [ ✓ ]"
+	logger_success "Detected Architecture   :: ${arch}   [ ✓ ]"
 
 	pacman_config
+	echo ""
 
 	select_aur_helper
 	if ! install_packages; then
@@ -331,7 +333,7 @@ function main() {
 	fi
 
 	bash "$PROJECT_ROOT/setup.sh"
-	logger_success "NCTRN installation completed successfully."
+	logger_success "Installation is complete and you may now reboot"
 }
 
 if [[ "${NCTRN_VERIFIED_ARCHIVE:-0}" != "1" ]]; then
