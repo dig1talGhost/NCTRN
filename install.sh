@@ -221,8 +221,7 @@ function install_packages() {
 	logger_info "Installing packages..."
 	echo ""
 
-	sudo pacman -Syu
-	if ! "$AUR_HELPER" -S --needed "${missing_packages[@]}" </dev/tty; then
+	if ! "$AUR_HELPER" -Syu --needed "${missing_packages[@]}" </dev/tty; then
 		logger_error "Package installation failed."
 		logger_warn "Review the package-manager output for unresolved conflicts. Configuration was not installed."
 		return 1
