@@ -28,7 +28,6 @@ hl.config({
             new_optimizations = true,
             ignore_opacity    = false,
             xray              = true,
-            -- blurls = "waybar",
         },
 
         shadow             = {
